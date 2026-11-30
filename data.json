@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio_lenient",
   "version": 1,
-  "updatedAt": "2026-11-30T16:53:25.470Z",
+  "updatedAt": "2026-11-30T20:30:01.367Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -71,7 +71,7 @@
     {
       "name": "美光科技",
       "code": "MU.US",
-      "price": 633.66,
+      "price": 639.66,
       "currency": "€",
       "note": "DCF 概率加权 $876 / 区间 269-1396",
       "group": "watch_TR",
@@ -84,7 +84,7 @@
     {
       "name": "Apple",
       "code": "AAPL.US",
-      "price": 323.44,
+      "price": 326.89,
       "currency": "€",
       "note": "DCF 敏感性 P5-P90 / PE 30× 基准",
       "group": "watch_TR",
@@ -110,7 +110,7 @@
     {
       "name": "Vertiv",
       "code": "VRT.US",
-      "price": 187.46,
+      "price": 185.97,
       "currency": "$",
       "note": "DCF WACC 11.5% g 3.5% / PE 35-45×",
       "group": "Trading 212",
@@ -335,7 +335,7 @@
       "high1": 483,
       "low2": 354,
       "high2": 561,
-      "price": 449.9,
+      "price": 448.18,
       "currency": "€",
       "note": "",
       "memo": "基于26年中报更新估值",
@@ -361,7 +361,7 @@
       "high1": 330,
       "low2": 216,
       "high2": 406,
-      "price": 263.49,
+      "price": 265.07,
       "currency": "€",
       "note": "",
       "memo": "26年中报之后修正",
@@ -426,7 +426,7 @@
       "high1": 260,
       "low2": 115,
       "high2": 315,
-      "price": 110,
+      "price": 111,
       "currency": "$",
       "note": "",
       "memo": "",
@@ -452,7 +452,7 @@
       "high1": 311,
       "low2": 195.5,
       "high2": 357.65,
-      "price": 325,
+      "price": 329,
       "currency": "$",
       "note": "",
       "memo": "",
