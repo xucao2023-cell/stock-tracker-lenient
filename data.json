@@ -1,12 +1,12 @@
 {
   "app": "stock_tracker_doppio_lenient",
   "version": 1,
-  "updatedAt": "2026-12-16T03:09:15.328Z",
+  "updatedAt": "2026-12-16T09:17:48.933Z",
   "stocks": [
     {
       "name": "腾讯控股",
       "code": "00700.HK",
-      "price": 40,
+      "price": 41,
       "currency": "€",
       "note": "DCF 842 / 熊市 479 / CAPEX失败 463",
       "group": "Trade Republic",
@@ -162,7 +162,7 @@
     {
       "name": "中国移动",
       "code": "600941.SH",
-      "price": 105,
+      "price": 104,
       "currency": "¥",
       "note": "A 股 DCF / PB 低估 / 分红率 75%",
       "group": "watch_A股",
@@ -227,7 +227,7 @@
     {
       "name": "沪电股份",
       "code": "002463.SZ",
-      "price": 79,
+      "price": 80,
       "currency": "¥",
       "note": "DCF 基准 108 / 谨慎 99 / 乐观 158",
       "group": "watch_A股",
@@ -240,7 +240,7 @@
     {
       "name": "春秋航空",
       "code": "601021.SH",
-      "price": 46,
+      "price": 45,
       "currency": "¥",
       "note": "DCF 39.2 / PE 40.8-46.6 / 胜率 33%",
       "group": "A股",
@@ -309,7 +309,7 @@
       "high1": 180,
       "low2": 110,
       "high2": 235,
-      "price": 120,
+      "price": 121,
       "currency": "¥",
       "note": "",
       "memo": "基于26年中报，小心价格战",
