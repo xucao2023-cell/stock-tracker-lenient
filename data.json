@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio_lenient",
   "version": 1,
-  "updatedAt": "2026-12-24T15:05:20.675Z",
+  "updatedAt": "2026-12-24T15:05:25.428Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -374,7 +374,7 @@
       "high1": 64,
       "low2": 47,
       "high2": 69,
-      "price": 61.26,
+      "price": 61.22,
       "currency": "€",
       "note": "",
       "memo": "26年半年报后的估值",
@@ -387,7 +387,7 @@
       "high1": 1600,
       "low2": 900,
       "high2": 1900,
-      "price": 1262,
+      "price": 1272,
       "currency": "€",
       "note": "",
       "memo": "",
