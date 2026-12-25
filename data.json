@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio_lenient",
   "version": 1,
-  "updatedAt": "2026-12-25T15:08:40.415Z",
+  "updatedAt": "2026-12-25T15:08:45.375Z",
   "stocks": [
     {
       "name": "腾讯控股",
